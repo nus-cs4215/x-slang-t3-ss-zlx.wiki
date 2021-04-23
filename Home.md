@@ -1,6 +1,2 @@
 # T3 Python Wiki
-
-## Developer Guide
-
-## User Manual
-
+This Wiki contains the Developer Guide and User Manual for our T3 Python Project
